@@ -49,9 +49,9 @@ List * createList()
 
 void * firstList(List * list) 
 {
-    Node* primero = list->head;
-    list->current = primero;
-    return *primero;
+    if(list->head == NULL || list == NULL) return NULL;
+    list->current = list->head;
+    return list->head->data;
 }
 
 void * nextList(List * list) {

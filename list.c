@@ -51,7 +51,7 @@ void * firstList(List * list)
 {
     Node* primero = list->head;
     list->current = primero;
-    return NULL;
+    return list;
 }
 
 void * nextList(List * list) {

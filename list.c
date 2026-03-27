@@ -66,7 +66,8 @@ void * nextList(List * list)
 //   - La primera retorna el dato del último elemento en la lista y actualiza el current al nodo correspondiente.
 //   - La segunda función retorna el dato del nodo anterior a current y actualiza el current para que apunte a ese nodo.
 
-void * lastList(List * list) {
+void * lastList(List * list) 
+{
     return NULL;
 }
 
@@ -93,7 +94,7 @@ void pushCurrent(List * list, void * data)
 
     Node* nuevoNodo = createNode(data);
     
-    if(list->current == list->tail) // si current es el tail osea el ultimo nodo
+    if(list->current == list->tail) // si current es el tail osea el ultimo nodo // agregamos el final
     {
         list->current->next = nuevoNodo;
         nuevoNodo->prev = list->current;
@@ -101,7 +102,7 @@ void pushCurrent(List * list, void * data)
     }
     else
     {
-        Node* siguienteNodo = list->current->next; // siguiente al actual
+        Node* siguienteNodo = list->current->next; // siguiente al actual //
         nuevoNodo->next = siguienteNodo; // Ponemos al nodo 
         nuevoNodo->prev = list->current; // entremedio de estos dos, osea el current y el next al current
         list->current->next = nuevoNodo; // y actualizamos

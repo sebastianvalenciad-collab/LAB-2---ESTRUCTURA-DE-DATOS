@@ -55,7 +55,9 @@ void * firstList(List * list)
 }
 
 void * nextList(List * list) {
-    return NULL;
+    if(list == NULL || list->current == NULL) return NULL;
+    list->current = list->current->next;
+    return list->current->next;
 }
 
 // 3. Programe las funciones void * lastList(List * list) y void * prevList(List * list).

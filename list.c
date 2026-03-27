@@ -81,11 +81,19 @@ void pushCurrent(List * list, void * data)
 
     Node* nuevoNodo = createNode(data);
     //
-    if(list->current == list->tail)
+    if(list->current == list->tail) // si current es el tail
     {
         list->current->next = nuevoNodo;
         nuevoNodo->prev = list->current;
         list->tail = nuevoNodo;
+    }
+    else
+    {
+        Node* siguienteNodo = list->current->next;
+        nuevoNodo->next = siguienteNodo;
+        nuevoNodo->prev = list->current;
+        list->current->next = nuevoNodo;
+        siguienteNodo->prev = nuevoNodo;
     }
 }
 

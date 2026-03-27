@@ -33,3 +33,9 @@ list.c:42:10: error: invalid type argument of ‘->’ (have ‘List’ {aka ‘
    42 |     lista->current = NULL;
       |          ^~
 75f7f6a
+Fri Mar 27 05:57:55 PM UTC 2026: 
+ list.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  1|5
+total_score: 10/60
+5d5e2e5

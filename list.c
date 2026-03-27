@@ -34,8 +34,13 @@ Node * createNode(void * data) {
 // 1. Programe la función List* createList(), la cual retorna el puntero del tipo de dato List con sus valores inicializados en NULL.
 // Recuerda reservar memoria al puntero usando malloc o calloc.
 
-List * createList() {
-     return NULL;
+List * createList() 
+{
+    List lista =  malloc(sizeof(List));
+    lista->head = NULL;
+    lista->tail = NULL;
+    lista->current = NULL;
+    return NULL;
 }
 
 // 2. Programe las funciones void * firstList(List * list) y void * nextList(List * list).
@@ -80,7 +85,7 @@ void pushCurrent(List * list, void * data)
     if(list == NULL || list->current == NULL) return;
 
     Node* nuevoNodo = createNode(data);
-    //
+    
     if(list->current == list->tail) // si current es el tail
     {
         list->current->next = nuevoNodo;

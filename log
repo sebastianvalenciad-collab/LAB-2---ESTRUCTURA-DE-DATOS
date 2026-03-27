@@ -14,3 +14,22 @@ Fri Mar 27 05:53:52 PM UTC 2026:
  tests:  1|5
 total_score: 10/60
 162b907
+Fri Mar 27 05:57:34 PM UTC 2026: 
+ list.c | 9 +++++++--
+ 1 file changed, 7 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘createList’:
+list.c:39:19: error: invalid initializer
+   39 |     List lista =  malloc(sizeof(List));
+      |                   ^~~~~~
+list.c:40:10: error: invalid type argument of ‘->’ (have ‘List’ {aka ‘struct List’})
+   40 |     lista->head = NULL;
+      |          ^~
+list.c:41:10: error: invalid type argument of ‘->’ (have ‘List’ {aka ‘struct List’})
+   41 |     lista->tail = NULL;
+      |          ^~
+list.c:42:10: error: invalid type argument of ‘->’ (have ‘List’ {aka ‘struct List’})
+   42 |     lista->current = NULL;
+      |          ^~
+75f7f6a

@@ -45,3 +45,14 @@ Fri Mar 27 05:58:57 PM UTC 2026:
  tests:  2|4
 total_score: 20/60
 ed770db
+Fri Mar 27 06:10:14 PM UTC 2026: 
+ list.c | 16 +++++++++-------
+ 1 file changed, 9 insertions(+), 7 deletions(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘firstList’:
+list.c:54:1: error: control reaches end of non-void function [-Werror=return-type]
+   54 | }
+      | ^
+cc1: all warnings being treated as errors
+6375baa

@@ -150,6 +150,7 @@ void * popCurrent(List * list)
 {
     if(list == NULL || list->current == NULL) return NULL;
 
+    Node* nodoEliminado = list->current;
     void* dato = list->current->data;
 
     if(list->head == list->tail) // 1 nodo
@@ -181,6 +182,7 @@ void * popCurrent(List * list)
         siguiente->prev = anterior;
         list->current = siguiente;
     }
+    free(nodoEliminado);
     return dato;
 }
 

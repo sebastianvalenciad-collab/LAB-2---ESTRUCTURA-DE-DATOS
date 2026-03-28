@@ -163,7 +163,7 @@ void * popCurrent(List * list)
         void* dato = list->current->data;
         Node* aux = list->current->prev;
         list->current = list->current->prev;
-        list->current->prev = aux;
+        list->current->next = aux;
         return dato;
     }
     

@@ -135,3 +135,13 @@ Sat Mar 28 03:08:26 PM UTC 2026:
  tests:  6|3
 total_score: 30/60
 83b3476
+Sat Mar 28 03:28:12 PM UTC 2026: 
+ list.c | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘lastList’:
+list.c:72:34: error: ‘Node’ has no member named ‘tail’
+   72 |     list->current = list->current->tail;
+      |                                  ^~
+3ae98bc

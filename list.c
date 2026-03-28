@@ -93,6 +93,8 @@ void pushFront(List * list, void * data)
     {
         list->head = nuevoNodo;
         list->head->prev = NULL;
+        list->tail = list->head;
+        list->current = list->head;
     }
     else
     {

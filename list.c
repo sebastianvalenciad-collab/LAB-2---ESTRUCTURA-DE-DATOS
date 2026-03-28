@@ -152,14 +152,14 @@ void * popCurrent(List * list)
 
     if(list->current->prev == NULL)
     {
-        dato = list->current->data;
+        void* dato = list->current->data;
         list->current = list->current->next;
         list->current->prev = NULL;
         return dato;
     }
     else
     {
-        dato = list->current->data;
+        void* dato = list->current->data;
         Node* aux = list->current->prev;
         list->current = list->current->prev;
         list->current->prev = aux;

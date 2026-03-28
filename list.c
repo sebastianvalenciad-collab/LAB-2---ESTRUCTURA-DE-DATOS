@@ -84,7 +84,14 @@ void * prevList(List * list)
 // 4. Programe la función void pushFront(List * list, void * data), la cual agrega un dato al comienzo de la lista.
 // Puede utilizar la función Node* createNode(void * data) la cual crea, incializa y retorna un nodo con el dato correspondiente.
 
-void pushFront(List * list, void * data) {
+void pushFront(List * list, void * data) 
+{
+    if(list == NULL || list->head == NULL) return NULL;
+    
+    Node* nuevoNodo = createNode(data);
+    list->head->prev = nuevoNodo;
+    list->head = nuevoNodo;
+    return list->head->data;
 }
 
 void pushBack(List * list, void * data) {

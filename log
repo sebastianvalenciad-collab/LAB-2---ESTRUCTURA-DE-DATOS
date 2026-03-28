@@ -145,3 +145,9 @@ list.c:72:34: error: ‘Node’ has no member named ‘tail’
    72 |     list->current = list->current->tail;
       |                                  ^~
 3ae98bc
+Sat Mar 28 03:28:47 PM UTC 2026: 
+ list.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  7|3
+total_score: 30/60
+12ca053

@@ -151,3 +151,15 @@ Sat Mar 28 03:28:47 PM UTC 2026:
  tests:  7|3
 total_score: 30/60
 12ca053
+Sat Mar 28 03:34:55 PM UTC 2026: 
+ list.c | 7 +++++--
+ 1 file changed, 5 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘prevList’:
+list.c:78:54: error: ‘NULLL’ undeclared (first use in this function); did you mean ‘NULL’?
+   78 |     if(list == NULL || list->current == NULL) return NULLL;
+      |                                                      ^~~~~
+      |                                                      NULL
+list.c:78:54: note: each undeclared identifier is reported only once for each function it appears in
+171165a

@@ -102,7 +102,6 @@ void pushFront(List * list, void * data)
         list->head->prev = nuevoNodo;
         list->head = nuevoNodo;
     }
-
 }
 
 void pushBack(List * list, void * data) {
@@ -147,7 +146,26 @@ void * popBack(List * list) {
 // 6. Programe la función void* popCurrent(List * list), la cual elimina el nodo que está en la posición del current de la lista enlazada, y además retorna el dato del nodo eliminado.
 // Nota: El current debe quedar apuntando al nodo siguiente del eliminado.
 
-void * popCurrent(List * list) {
+void * popCurrent(List * list) 
+{
+    if(list == NULL || list->current == NULL) return NULL;
+
+    if(list->current->prev == NULL)
+    {
+        dato = list->current->data;
+        list->current = list->current->next;
+        list->current->prev = NULL;
+        return dato;
+    }
+    else
+    {
+        dato = list->current->data;
+        aux = list->current->prev;
+        list->current = list->current->prev;
+        list->current->prev = aux;
+        return dato;
+    }
+    
     return NULL;
 }
 

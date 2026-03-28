@@ -150,24 +150,38 @@ void * popCurrent(List * list)
 {
     if(list == NULL || list->current == NULL) return NULL;
 
-    if(list->current->prev == NULL)
+    void* dato = list->current->data;
+
+    if(list->head == list->tail) // 1 nodo
     {
-        void* dato = list->current->data;
-        list->current = list->current->next;
+        list->current = NULL;
+        list->head = NULL;
+        list->tail = NULL;
+    }
+    else if(list->current == list->head) // current es el primer nodo (head)
+    {
+        Node* auxiliar = list->head->next;
+        list->head = auxiliar;
+        list->current = list->head;
         list->current->prev = NULL;
-        list->head = list->current;
-        return dato;
+    }
+    else if(list->current == list->tail) // current es el ultimo nodo (tail)
+    {
+        Node* auxiliar = list->tail->prev;
+        list->tail = auxiliar;
+        list->tail->next = NULL;
+        list->current = list->tail;
     }
     else
     {
-        void* dato = list->current->data;
-        Node* aux = list->current->prev;
-        list->current = list->current->prev;
-        list->current->next = aux;
-        return dato;
+        Node* siguiente = list->current->next;
+        Node* anterior = list->current->prev;
+
+        anterior->next = siguiente;
+        siguiente->prev = anterior;
+        list->current = siguiente;
     }
-    
-    return NULL;
+    return dato;
 }
 
 void cleanList(List * list) {

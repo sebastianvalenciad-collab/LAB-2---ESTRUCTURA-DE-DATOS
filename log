@@ -163,3 +163,8 @@ list.c:78:54: error: ‘NULLL’ undeclared (first use in this function); did yo
       |                                                      NULL
 list.c:78:54: note: each undeclared identifier is reported only once for each function it appears in
 171165a
+Sat Mar 28 03:35:05 PM UTC 2026: 
+ list.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  0|0
+b18b690

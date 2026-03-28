@@ -77,6 +77,7 @@ void * prevList(List * list)
 {   
     if(list == NULL || list->current == NULL) return NULL;
     list->current = list->current->prev;
+    if(list->current == NULL) return NULL;
     return list->current->data;
 }
 

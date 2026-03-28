@@ -155,6 +155,7 @@ void * popCurrent(List * list)
         void* dato = list->current->data;
         list->current = list->current->next;
         list->current->prev = NULL;
+        list->head = list->current;
         return dato;
     }
     else

@@ -253,3 +253,14 @@ list.c:163:9: error: ‘aux’ undeclared (first use in this function)
   163 |         aux = list->current->prev;
       |         ^~~
 05ed477
+Sat Mar 28 04:04:26 PM UTC 2026: 
+ list.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘popCurrent’:
+list.c:155:9: error: ‘dato’ undeclared (first use in this function)
+  155 |         dato = list->current->data;
+      |         ^~~~
+list.c:155:9: note: each undeclared identifier is reported only once for each function it appears in
+b3b4e3f
